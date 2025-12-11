@@ -20,16 +20,16 @@ API_ID = 32218311
 API_HASH = "f64e1a0fc206f1ac94d11cc699ad1080"
 
 # Put YOUR USER string session here (required)
-STRING_SESSION = ""   # <-- paste your Pyrogram v2 string session
+STRING_SESSION = ""   
 
 # Optional: Bot token (if you want the message to appear from a bot)
-BOT_TOKEN = ""        # e.g. "123456:ABC-DEF..."
+BOT_TOKEN = ""        
 
-# Target group to report VC joins (integer form, e.g. -1001234567890)
+# Target group to report VC joins (integer form, e.g. -1002385742084)
 TARGET_GROUP_ID = -1002385742084
 
 # Admin user ids to DM for guaranteed delivery (list of integers)
-ADMIN_USER_IDS = [7990456522]
+ADMIN_USER_IDS = [7487670897]
 
 # If bot send fails, allow sending as the user account to the group
 FALLBACK_SEND_AS_USER = True
